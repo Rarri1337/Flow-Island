@@ -8,13 +8,13 @@
 
 Переключи трек, пока пишешь текст. Оставь файл на полке между двумя приложениями. Запусти таймер для работы. Наведи курсор на верхний край экрана, чтобы раскрыть островок, и отведи в сторону, чтобы свернуть.
 
-**Версия 1.9.0**　·　macOS 14+　·　Apple Silicon и Intel　·　С вырезом и без него
+**Версия 1.9.1**　·　macOS 14+　·　Apple Silicon и Intel　·　С вырезом и без него
 
 [**Установка**](docs/ru/installation.md)　·　[Первый запуск](docs/ru/getting-started.md)　·　[Частые вопросы](docs/ru/faq.md)
 
-> При проверке Gatekeeper отклонил эту сборку. Если macOS блокирует запуск, оставь защиту включённой и дождись обновления.
+[**↓ Скачать DMG · 1.9.1**](https://github.com/Rarri1337/Flow-Island/releases/latest/download/Flow-Island.dmg)　·　[О выпуске](https://github.com/Rarri1337/Flow-Island/releases/latest)
 
-[**↓ Скачать DMG · 1.9.0**](https://github.com/Rarri1337/Flow-Island/releases/download/v1.9.0/Flow-Island.dmg)　·　[О выпуске](https://github.com/Rarri1337/Flow-Island/releases/tag/v1.9.0)
+Если у тебя 1.9.0, установи 1.9.1 вручную один раз. Следующие версии приложение предложит само.
 
 ## Один взгляд, одно движение
 
