@@ -2,6 +2,7 @@
 
 # Version history
 
+- **1.9.6** — Controls follow the last active player across pauses and restarts. Improved control of hidden Yandex Music while Spotify is running.
 - **1.9.4** — Fixed track and cover updates while Yandex Music is minimized and still active. Added Spotify playback checks and a consistent local signing identity.
 - **1.9.2** — Recover valid preferences and tab order from incomplete settings. Keep the saved timer state if encoding fails.
 - **1.9.1** — daily GitHub Releases checks, signed update feed and archives, a manual check and an automatic check preference.
