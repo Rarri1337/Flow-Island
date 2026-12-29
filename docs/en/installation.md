@@ -2,7 +2,7 @@
 
 # Install Flow Island
 
-> Test build with an ad-hoc signature, no Developer ID and no Apple notarization. Gatekeeper rejected this build during assessment. If macOS blocks launch, keep security settings enabled and wait for a signed release.
+> Gatekeeper rejected this build during testing. If macOS blocks launch, keep security protections enabled and wait for an update.
 
 1. [**↓ Download DMG · 1.9.0**](https://github.com/Rarri1337/Flow-Island/releases/download/v1.9.0/Flow-Island.dmg) · [Release notes](https://github.com/Rarri1337/Flow-Island/releases/tag/v1.9.0)
 2. Compare the SHA-256 with SHA256SUMS. In Terminal type `shasum -a 256 `, drag in the DMG and press Return. Stop if the values differ.

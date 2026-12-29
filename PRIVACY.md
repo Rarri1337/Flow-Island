@@ -1,11 +1,11 @@
 [English](README.md)　·　[Русский](README_RU.md)
 
-# Privacy · preview data practices
+# Privacy · data practices
 
-This description covers the 1.9.0 distribution candidate. Flow Island reads enabled player metadata, playback state and artwork. Accessibility can expose UI labels in supported players, call windows and Clock. The app monitors selected system events such as audio device changes, power, network state and keyboard indicators. Calendar and reminder access can expose titles, times and meeting links. The reviewed code does not include a Messages reader, analytics SDK or an automatic crash upload service.
+This description covers the 1.9.0 release. Flow Island reads enabled player metadata, playback state and artwork. Accessibility can expose UI labels in supported players, call windows and Clock. The app monitors selected system events such as audio device changes, power, network state and keyboard indicators. Calendar and reminder access can expose titles, times and meeting links. The reviewed code does not include a Messages reader, analytics SDK or an automatic crash upload service.
 
 Preferences, notes and timer state use local user defaults. The shelf stores references, bookmarks and sometimes copies in Application Support/FlowIsland. Unpinned items are eligible for cleanup after 24 hours. Pins persist. A separate browser extension reads allowed pages’ media information. A local bridge exchanges track and command files. It removes stale entries during scans, so files can remain while the app is closed.
 
-Cover art requests may contact remote image hosts and Yandex album pages, disclosing network information and album identifiers. Optional weather requires Apple services and appropriate entitlements. Enabled update checks contact the feed and download host. Services receive network requests under their own policies. No public update feed is enabled in this preview.
+Cover art requests may contact remote image hosts and Yandex album pages, disclosing network information and album identifiers. Optional weather requires Apple services and appropriate entitlements. Enabled update checks contact the feed and download host. Services receive network requests under their own policies. No public update feed is enabled in this version.
 
 Revoke access in macOS or the browser. See [removal](docs/en/uninstall.md). GitHub reports are public. Do not include personal information.

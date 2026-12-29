@@ -8,11 +8,11 @@
 
 Change a track while writing, park a file between two apps or start a focus timer without leaving your work. Hover at the top of your Mac to open the island. Move away to collapse it.
 
-**1.9.0 preview**　·　macOS 14+　·　Apple silicon & Intel　·　With or without a notch
+**Version 1.9.0**　·　macOS 14+　·　Apple silicon & Intel　·　With or without a notch
 
 [**Installation**](docs/en/installation.md)　·　[First launch](docs/en/getting-started.md)　·　[FAQ](docs/en/faq.md)
 
-> Test build with an ad-hoc signature, no Developer ID and no Apple notarization. Gatekeeper rejected this build during assessment. If macOS blocks launch, keep security settings enabled and wait for a signed release.
+> Gatekeeper rejected this build during testing. If macOS blocks launch, keep security protections enabled and wait for an update.
 
 [**↓ Download DMG · 1.9.0**](https://github.com/Rarri1337/Flow-Island/releases/download/v1.9.0/Flow-Island.dmg)　·　[Release notes](https://github.com/Rarri1337/Flow-Island/releases/tag/v1.9.0)
 

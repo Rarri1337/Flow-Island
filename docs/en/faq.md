@@ -4,7 +4,7 @@
 
 **What does it do?** It puts music, files and time controls at the top of your display.
 
-**Where do I download and install it?** See [installation and availability](installation.md). Only a preview is available.
+**Where do I download and install it?** See [installation and availability](installation.md).
 
 **Do I need a notch or an M-series Mac?** No. Apple silicon and Intel binaries are included for macOS 14+. Intel hardware testing is pending.
 
@@ -20,4 +20,4 @@
 
 **What stays on my Mac?** Preferences, notes and shelf data may persist. See [privacy](../../PRIVACY.md) and [removal](uninstall.md).
 
-**Is it free?** This preview has no in-app purchase. Future pricing has not been announced. Music services may charge separately.
+**Is it free?** Version 1.9.0 has no in-app purchase. Future pricing has not been announced. Music services may charge separately.

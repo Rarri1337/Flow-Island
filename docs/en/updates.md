@@ -2,6 +2,4 @@
 
 # Updates
 
-There is no public feed yet. The local preview does not contact an unclaimed repository. A separate test build completed a signed Sparkle update locally.
-
-For a future verified build, open the waveform menu and choose **Check for Updates…**. Review the version, approve installation and let the app restart. Automatic checks are optional. If the check fails, use [manual installation](installation.md) after quitting the app. Keep the same preferences and back up important shelf items separately.
+Automatic updates are disabled in 1.9.0. Compare your installed version with the [latest release](https://github.com/Rarri1337/Flow-Island/releases/latest). If an update is available, save important shelf items, quit Flow Island and follow the [installation guide](installation.md).
