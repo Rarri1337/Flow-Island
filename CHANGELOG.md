@@ -2,6 +2,7 @@
 
 # Version history
 
+- **1.9.4** — Fixed track and cover updates while Yandex Music is minimized and still active. Added Spotify playback checks and a consistent local signing identity.
 - **1.9.2** — Recover valid preferences and tab order from incomplete settings. Keep the saved timer state if encoding fails.
 - **1.9.1** — daily GitHub Releases checks, signed update feed and archives, a manual check and an automatic check preference.
 - **1.9.0** — system language selection, six interface languages and localized playback controls. Distribution testing includes a separate Sparkle channel.

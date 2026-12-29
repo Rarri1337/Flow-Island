@@ -8,13 +8,13 @@
 
 Change a track while writing, park a file between two apps or start a focus timer without leaving your work. Hover at the top of your Mac to open the island. Move away to collapse it.
 
-**Version 1.9.2**　·　macOS 14+　·　Apple silicon & Intel　·　With or without a notch
+**Version 1.9.4**　·　macOS 14+　·　Apple silicon & Intel　·　With or without a notch
 
 [**Installation**](docs/en/installation.md)　·　[First launch](docs/en/getting-started.md)　·　[FAQ](docs/en/faq.md)
 
-[**↓ Download DMG · 1.9.2**](https://github.com/Rarri1337/Flow-Island/releases/latest/download/Flow-Island.dmg)　·　[Release notes](https://github.com/Rarri1337/Flow-Island/releases/latest)
+[**↓ Download DMG · 1.9.4**](https://github.com/Rarri1337/Flow-Island/releases/latest/download/Flow-Island.dmg)　·　[Release notes](https://github.com/Rarri1337/Flow-Island/releases/latest)
 
-Coming from 1.9.0? Install 1.9.2 manually once. Flow Island will offer future updates automatically.
+Coming from 1.9.0? Install 1.9.4 manually once. Flow Island will offer future updates automatically.
 
 ## One glance, one gesture
 
