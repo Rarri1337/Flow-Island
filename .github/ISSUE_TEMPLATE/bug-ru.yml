@@ -1,0 +1,87 @@
+{
+  "name": "Ошибка",
+  "description": "Публичное обращение. Удали личные данные, пути и секреты перед отправкой.",
+  "labels": [
+    "bug"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "**Публичное обращение. Удали личные данные, пути и секреты перед отправкой.**"
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Версия Flow Island"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Версия macOS"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Модель Mac и процессор"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Что произошло?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Шаги воспроизведения"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Ожидаемый результат"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Фактический результат"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Необязательный снимок или фрагмент журнала"
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

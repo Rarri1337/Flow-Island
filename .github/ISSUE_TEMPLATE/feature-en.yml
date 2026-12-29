@@ -1,0 +1,33 @@
+{
+  "name": "Feature request",
+  "description": "Public report. Remove personal data, paths and secrets before sharing.",
+  "labels": [
+    "enhancement"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "**Public report. Remove personal data, paths and secrets before sharing.**"
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "What are you trying to do?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "What change would help?"
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}

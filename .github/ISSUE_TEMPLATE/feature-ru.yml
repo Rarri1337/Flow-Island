@@ -1,0 +1,33 @@
+{
+  "name": "Предложение",
+  "description": "Публичное обращение. Удали личные данные, пути и секреты перед отправкой.",
+  "labels": [
+    "enhancement"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "**Публичное обращение. Удали личные данные, пути и секреты перед отправкой.**"
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Какую задачу нужно решить?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "attributes": {
+        "label": "Какое изменение поможет?"
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}
