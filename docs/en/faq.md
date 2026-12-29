@@ -20,4 +20,4 @@
 
 **What stays on my Mac?** Preferences, notes and shelf data may persist. See [privacy](../../PRIVACY.md) and [removal](uninstall.md).
 
-**Is it free?** Version 1.9.1 has no in-app purchase. Future pricing has not been announced. Music services may charge separately.
+**Is it free?** Version 1.9.2 has no in-app purchase. Future pricing has not been announced. Music services may charge separately.
