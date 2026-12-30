@@ -2,7 +2,9 @@
 
 # Privacy · data practices
 
-This description covers the 1.9.6 release. To restore the player selection, the app stores the last source identifier locally. Flow Island reads enabled player metadata, playback state and artwork. Accessibility can expose UI labels in supported players, call windows and Clock. The app monitors selected system events such as audio device changes, power, network state and keyboard indicators. Calendar and reminder access can expose titles, times and meeting links. The reviewed code does not include a Messages reader, analytics SDK or an automatic crash upload service.
+This description covers the 1.9.8 release. To restore the player selection, the app stores the last source identifier locally. Flow Island reads enabled player metadata, playback state and artwork. Accessibility can expose UI labels in supported players, call windows and Clock. The app monitors selected system events such as audio device changes, power, network state and keyboard indicators. Calendar and reminder access can expose titles, times and meeting links. The reviewed code does not include a Messages reader, analytics SDK or an automatic crash upload service.
+
+The recording indicator checks for the system stop button via Accessibility. Delayed notifications use window size and position. Neither feature records screen pixels or audio.
 
 Preferences, notes and timer state use local user defaults. The shelf stores references, bookmarks and sometimes copies in Application Support/FlowIsland. Unpinned items are eligible for cleanup after 24 hours. Pins persist. A separate browser extension reads allowed pages’ media information. A local bridge exchanges track and command files. It removes stale entries during scans, so files can remain while the app is closed.
 
