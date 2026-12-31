@@ -26,3 +26,10 @@ The island also offers a stopwatch, notes, app shortcuts, audio output selection
 For a MacBook or desktop Mac, use a supported, patched macOS version from 14 onward. Only the current development Mac was exercised. External screen placement is implemented but needs wider testing. Local timers and notes work offline. Streaming, artwork downloads and updates require internet access. See [permissions](permissions.md).
 
 ![Quick note](../../assets/screenshots/quick-actions.png)
+
+## Weather
+
+- Weather sits beside Timer. Its background follows the entire island.
+- Now shows temperature and feels-like temperature. Use the arrows in Hourly for the next 24 hours. Week shows precipitation chances and temperature ranges for seven days.
+- Select Choose city and enter a name. Add a country code to narrow the search, for example Paris, FR. The arrow opens Weather on your Mac.
+- Forecasts come from [Open-Meteo](https://open-meteo.com/) and may differ from Apple Weather. No device location permission is required.

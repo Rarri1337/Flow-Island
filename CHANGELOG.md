@@ -2,6 +2,13 @@
 
 # Version history
 
+## 1.9.9
+
+- Weather sits beside Timer. Its background follows the entire island.
+- Now shows temperature and feels-like temperature. Use the arrows in Hourly for the next 24 hours. Week shows precipitation chances and temperature ranges for seven days.
+- Select Choose city and enter a name. Add a country code to narrow the search, for example Paris, FR. The arrow opens Weather on your Mac.
+- Forecasts come from [Open-Meteo](https://open-meteo.com/) and may differ from Apple Weather. No device location permission is required.
+
 ## 1.9.8
 
 - Smoother opening and closing transitions and refined waveform motion.

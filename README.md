@@ -8,13 +8,13 @@
 
 Change a track while writing, park a file between two apps or start a focus timer without leaving your work. Hover at the top of your Mac to open the island. Move away to collapse it.
 
-**Version 1.9.8**　·　macOS 14+　·　Apple silicon & Intel　·　With or without a notch
+**Version 1.9.9**　·　macOS 14+　·　Apple silicon & Intel　·　With or without a notch
 
 [**Installation**](docs/en/installation.md)　·　[First launch](docs/en/getting-started.md)　·　[FAQ](docs/en/faq.md)
 
-[**↓ Download DMG · 1.9.8**](https://github.com/Rarri1337/Flow-Island/releases/latest/download/Flow-Island.dmg)　·　[Release notes](https://github.com/Rarri1337/Flow-Island/releases/latest)
+[**↓ Download DMG · 1.9.9**](https://github.com/Rarri1337/Flow-Island/releases/latest/download/Flow-Island.dmg)　·　[Release notes](https://github.com/Rarri1337/Flow-Island/releases/latest)
 
-Coming from 1.9.0? Install 1.9.8 manually once. Flow Island will offer future updates automatically.
+Coming from 1.9.0? Install 1.9.9 manually once. Flow Island will offer future updates automatically.
 
 ## One glance, one gesture
 
@@ -24,6 +24,7 @@ Coming from 1.9.0? Install 1.9.8 manually once. Flow Island will offer future up
 
 | While you work | In the island |
 | --- | --- |
+| Check the weather | Choose a city next to Timer. See 24 hours and seven days of forecasts from [Open-Meteo](https://open-meteo.com/). |
 | Keep listening | See the cover and artist. Hover to seek, pause or change tracks. Select another player from the wave menu. |
 | Move a file | Drag it to the top edge. Pin it, preview it or drag it out when you need it. |
 | Protect your time | Start a countdown or Pomodoro. Switch to Calendar without interrupting playback. |
